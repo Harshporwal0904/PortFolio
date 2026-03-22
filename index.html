@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Porwal | Full-Stack Developer & ML Engineer</title>
+    <meta name="description" content="Portfolio of Harsh Porwal — B.Tech CSE student skilled in Python, JavaScript, C++, React, Node.js, FastAPI, and Machine Learning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ PARTICLES CANVAS ============ -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- ============ CURSOR GLOW ============ -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>HP<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-split">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="status-dot"></span> Available for opportunities
+                </div>
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Harsh Porwal</h1>
+                <p class="hero-subtitle" id="typingText"></p>
+                <p class="hero-tagline">
+                    <span class="tagline-icon">⚡</span> Curious mind · Code crafter · Problem solver
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="180">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">LeetCode Problems</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="8">0</span><span class="stat-decimal">.49</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#projects" class="hero-btn primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="HarshCVnew.pdf" download class="hero-btn secondary">
+                        <span>Download CV</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                    <a href="HarshCVnew.pdf" target="_blank" class="hero-btn secondary">
+                        <span>Preview CV</span>
+                        <i class="fas fa-file-pdf"></i>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:porwalharsh02@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+916260724143" title="Phone" aria-label="Phone"><i class="fas fa-phone"></i></a>
+                    <a href="https://www.linkedin.com/in/harsh-porwal-hp01/" target="_blank" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Harshporwal0904" target="_blank" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="hero-photo-side">
+                <div class="profile-frame">
+                    <div class="profile-ring"></div>
+                    <img src="profile.jpg" alt="Harsh Porwal" class="profile-photo">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll</span>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">01.</span> About Me
+            </h2>
+            <div class="about-grid reveal">
+                <div class="about-text">
+                    <p>
+                        I'm an aspiring <strong>Full-Stack Developer & ML Engineer</strong> pursuing B.Tech in Computer Science
+                        at Lovely Professional University. I blend a deep understanding of computer science with
+                        hands-on experience in <strong>Python, JavaScript, C++, and SQL</strong> to turn ideas into impactful software.
+                    </p>
+                    <p>
+                        From building <strong>machine learning models</strong> for energy prediction to designing 
+                        <strong>real-time web applications</strong> with Flask and React, I enjoy bridging logic with creativity.
+                        I'm passionate about solving complex problems and always ready to dive into new challenges.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Phagwara, Punjab</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>B.Tech CSE, LPU</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-code-branch"></i>
+                            <span>Open Source Contributor</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="code-title">about.js</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code><span class="kw">const</span> <span class="var">harsh</span> = {
+  <span class="prop">role</span>: <span class="str">"Full-Stack Dev"</span>,
+  <span class="prop">passion</span>: <span class="str">"ML & AI"</span>,
+  <span class="prop">languages</span>: [<span class="str">"Python"</span>, <span class="str">"JS"</span>, <span class="str">"C++"</span>],
+  <span class="prop">motto</span>: <span class="str">"Build. Learn. Repeat."</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">02.</span> Technical Skills
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span>Python</span><span>JavaScript</span><span>C++</span><span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span>HTML/CSS</span><span>React</span><span>Tailwind CSS</span><span>Next.js</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>FastAPI</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span>Power BI</span><span>Excel</span><span>Docker</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-tilt>
+                    <div class="skill-icon"><i class="fas fa-users"></i></div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span>Problem-Solving</span><span>Time Management</span><span>Teamwork</span><span>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">03.</span> Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Summer Internship – Machine Learning & Introduction to AI</h3>
+                                <p class="timeline-org">Lovely Professional University</p>
+                            </div>
+                            <span class="timeline-date">Jun '25 – Jul '25</span>
+                        </div>
+                        <ul>
+                            <li>Worked on various <strong>machine learning projects</strong> using Python, gaining practical experience with scikit-learn, pandas, and matplotlib</li>
+                            <li>Applied both <strong>supervised</strong> and <strong>unsupervised learning</strong> techniques such as regression, classification, and clustering to analyze real-world datasets</li>
+                            <li>Learned how to <strong>clean data</strong>, <strong>engineer features</strong>, and <strong>evaluate model performance</strong> to improve prediction accuracy</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Python</span><span>scikit-learn</span><span>pandas</span><span>matplotlib</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">04.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1: Threading Simulator -->
+                <div class="project-card reveal">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-cogs"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/Ankit-Maj/threadingSim" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>Threading Simulator</h3>
+                    <span class="project-date">Oct '25</span>
+                    <ul>
+                        <li>Designed and developed a <strong>Threading Simulator</strong> web application to visualize and simulate multithreading models, synchronization mechanisms, and scheduling algorithms</li>
+                        <li>Built backend using <strong>Flask</strong>, implementing logic for thread creation, synchronization using semaphores and monitors, with FCFS and Round Robin scheduling</li>
+                        <li>Integrated backend and frontend using <strong>REST APIs</strong> with CORS support, enabling real-time and accurate simulation results</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Flask</span><span>REST APIs</span><span>CORS</span><span>JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: EnPred -->
+                <div class="project-card reveal">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-bolt"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/Harshporwal0904/EnergyPredictionModel" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>EnPred - Energy Prediction Model</h3>
+                    <span class="project-date">Sep '25</span>
+                    <ul>
+                        <li>Developed a <strong>Smart Energy Consumption Prediction</strong> model to analyze household energy usage patterns and forecast consumption using machine learning</li>
+                        <li>Performed <strong>data preprocessing</strong>, <strong>feature engineering</strong>, and <strong>exploratory data analysis</strong> on real-world energy datasets</li>
+                        <li>Built an interactive interface for visualization and prediction using <strong>Streamlit</strong>, enabling real-time energy consumption estimation</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Matplotlib</span><span>Streamlit</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">05.</span> Education
+            </h2>
+            <div class="education-timeline">
+                <div class="edu-card reveal">
+                    <div class="edu-icon-wrap">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="edu-details">
+                        <h3>Lovely Professional University</h3>
+                        <p class="edu-degree">Bachelor of Technology - Computer Science and Engineering</p>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Since Apr '23</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Phagwara, Punjab</span>
+                            <span class="edu-cgpa"><i class="fas fa-star"></i> CGPA: 8.49</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-icon-wrap secondary">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="edu-details">
+                        <h3>M.D D.A.V.N Sr. Sec. School</h3>
+                        <p class="edu-degree">Intermediate</p>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Apr '21 – Mar '22</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bamnia, Madhya Pradesh</span>
+                            <span class="edu-cgpa"><i class="fas fa-star"></i> Percentage: 73%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-icon-wrap tertiary">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="edu-details">
+                        <h3>M.D D.A.V.N High School</h3>
+                        <p class="edu-degree">Matriculation</p>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Apr '19 – Mar '20</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bamnia, Madhya Pradesh</span>
+                            <span class="edu-cgpa"><i class="fas fa-star"></i> Percentage: 78.6%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">06.</span> Achievements & Certificates
+            </h2>
+            <div class="achievements-grid">
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon trophy"><i class="fas fa-trophy"></i></div>
+                    <div class="achievement-body">
+                        <h4>LeetCode – Data Structures & Algorithms Practice</h4>
+                        <p>Solved <strong>180+ problems</strong> on LeetCode, strengthening problem-solving skills in data structures, algorithms, and competitive programming</p>
+                        <span class="achievement-date">June '25 – Present</span>
+                    </div>
+                </div>
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon cert"><i class="fas fa-certificate"></i></div>
+                    <div class="achievement-body">
+                        <h4>Privacy and Security On Social Media</h4>
+                        <p>NPTEL Certification — <a href="https://drive.google.com/drive/folders/1oQWilpuPMO5kxIXPxFPqFyi_Lv3YhQTz?usp=drive_link" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a></p>
+                        <span class="achievement-date">Apr '25</span>
+                    </div>
+                </div>
+                <div class="achievement-card reveal">
+                    <div class="achievement-icon cert"><i class="fas fa-certificate"></i></div>
+                    <div class="achievement-body">
+                        <h4>Oracle AI Foundation Associate</h4>
+                        <p>ORACLE Certification — <a href="https://drive.google.com/drive/folders/1oQWilpuPMO5kxIXPxFPqFyi_Lv3YhQTz?usp=drive_link" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a></p>
+                        <span class="achievement-date">Apr '25</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-accent">07.</span> Get In Touch
+            </h2>
+            <p class="contact-subtitle reveal">I'm always open to discussing new projects, creative ideas, or opportunities to be part of something amazing.</p>
+            <div class="contact-grid reveal">
+                <a href="mailto:porwalharsh02@gmail.com" class="contact-card" id="contact-email">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>porwalharsh02@gmail.com</p>
+                </a>
+                <a href="tel:+916260724143" class="contact-card" id="contact-phone">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <h4>Phone</h4>
+                    <p>+91 6260724143</p>
+                </a>
+                <a href="https://www.linkedin.com/in/harsh-porwal-hp01/" target="_blank" class="contact-card" id="contact-linkedin">
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h4>LinkedIn</h4>
+                    <p>harsh-porwal-hp01</p>
+                </a>
+                <a href="https://github.com/Harshporwal0904" target="_blank" class="contact-card" id="contact-github">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <h4>GitHub</h4>
+                    <p>Harshporwal0904</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">&lt;HP /&gt;</a>
+                <p>Designed & Built by Harsh Porwal &copy; 2026</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/harsh-porwal-hp01/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Harshporwal0904" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:porwalharsh02@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
